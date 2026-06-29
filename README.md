@@ -59,7 +59,7 @@ The following data cleaning steps were performed using **Power Query**:
 
 ## 📸 Dashboard Preview
 
-![Dashboard](Screenshots/DASHBOARD.png)
+![Dashboard](Screenshots/Dashboard.png)
 
 ---
 
